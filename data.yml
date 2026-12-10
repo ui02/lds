@@ -40,7 +40,7 @@ tabs:
       - date: "Dec. 27"
         text: "A slow day together"
 
-  friends:
+  memories:
     intro: "little moments worth keeping ♡"
     entries:
       - title: "ONE"
@@ -53,13 +53,13 @@ tabs:
   notes:
     intro: "Current Updates ✧"
     diary: |-
-11.28 STANLOG、TRAVELOGを更新
-11.25 STANLOGを更新
-11.20~21 DIARYページのカテゴリと左メニュー修正、過去記事アップ
-11.19 記事ページ内ライトボックス導入～
-11.22 DIARYページの左メニューとアーカイブページ作成。
-11.17 記事を追加
-11.08 Giving this little corner a fresh new look. TumblrFEEDを設置（ラグいし動き安定しない）
+      11.28 STANLOG、TRAVELOGを更新
+      11.25 STANLOGを更新
+      11.20~21 DIARYページのカテゴリと左メニュー修正、過去記事アップ
+      11.19 記事ページ内ライトボックス導入～
+      11.22 DIARYページの左メニューとアーカイブページ作成。
+      11.17 記事を追加
+      11.08 Giving this little corner a fresh new look. TumblrFEEDを設置（ラグいし動き安定しない）
 
     entries:
       - title: "Memo"

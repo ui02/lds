@@ -17,7 +17,7 @@ This version expects the existing `index.html` to contain:
 - `id="page-content"`
 - `id="paper-scroll"`
 - `id="page-number"`
-- tab elements with class `index-tab` and `data-page="schedule|calendar|friends|notes"`
+- tab elements with class `index-tab` and `data-page="schedule|calendar|memories|notes"`
 - a loaded js-yaml library exposed as `window.jsyaml`
 
 These are the elements used by the YAML-powered script you provided. If your current page already loads this version, no `index.html` change is needed.

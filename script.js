@@ -19,7 +19,7 @@ const pages = {
     number: '02',
     kind: 'calendar'
   },
-  friends: {
+  memories: {
     title: 'Memories',
     subtitle: 'the people who make every day brighter',
     number: '03',
