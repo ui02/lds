@@ -1,0 +1,202 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>My Journal</title>
+  <meta name="theme-color" content="#e8b18a">
+  <meta
+    name="description"
+    content="A little Notebook"
+  >
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=DM+Sans:wght@400;500;600&family=Playfair+Display:wght@600;700&display=swap"
+    rel="stylesheet"
+  >
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <main class="scene" aria-label="Decorative ring planner">
+
+    <!-- Loose paper decorations -->
+    <div class="loose-paper paper-left" aria-hidden="true"></div>
+    <div class="loose-paper paper-right" aria-hidden="true"></div>
+
+    <!-- Navigation tabs -->
+    <nav class="index-tabs" aria-label="Notebook sections">
+      <button
+        type="button"
+        class="index-tab tab-calendar"
+        data-page="calendar"
+        aria-selected="false"
+        aria-controls="page-content"
+      >
+        <span>Calendar</span>
+      </button>
+
+      <button
+        type="button"
+        class="index-tab tab-schedule active"
+        data-page="schedule"
+        aria-selected="true"
+        aria-controls="page-content"
+      >
+        <span>Schedule</span>
+      </button>
+
+      <button
+        type="button"
+        class="index-tab tab-friends"
+        data-page="friends"
+        aria-selected="false"
+        aria-controls="page-content"
+      >
+        <span>Characters</span>
+      </button>
+
+      <button
+        type="button"
+        class="index-tab tab-notes"
+        data-page="notes"
+        aria-selected="false"
+        aria-controls="page-content"
+      >
+        <span>Notes</span>
+      </button>
+    </nav>
+
+    <!-- Main notebook -->
+    <section class="notebook">
+
+      <div class="paper-grain" aria-hidden="true"></div>
+
+      <!-- Decorative weather icons -->
+      <div class="top-weather" aria-hidden="true">
+        <span>☼</span>
+        <span>☁</span>
+        <span>☂</span>
+      </div>
+
+      <!-- Date -->
+      <div class="date-line">
+        <span>Date</span>
+        <i></i>
+      </div>
+
+      <!-- Page heading -->
+      <header class="page-heading">
+        <div class="eyebrow">---</div>
+
+        <div class="title-row">
+          <span class="title-star" aria-hidden="true">✧</span>
+          <h1 id="page-title">Schedule</h1>
+          <span class="title-butterfly" aria-hidden="true">✿</span>
+        </div>
+
+        <p class="subtitle" id="page-subtitle">
+          little moments,,,
+        </p>
+      </header>
+
+      <!-- Dynamic page content -->
+      <div
+        class="paper-scroll"
+        id="paper-scroll"
+        tabindex="0"
+        aria-label="Notebook contents"
+      >
+        <section
+          class="page-content"
+          id="page-content"
+          aria-live="polite"
+          aria-atomic="false"
+        >
+        </section>
+      </div>
+
+      <!-- Page footer -->
+      <footer class="page-footer">
+        <span>✦ My Journal</span>
+        <span class="page-number" id="page-number">01</span>
+      </footer>
+
+      <!-- Stickers and decorations -->
+      <img
+        class="sticker-01"
+        src="assets/flower.svg"
+        alt=""
+        aria-hidden="true"
+      >
+
+      <img
+        class="sticker-02"
+        src=""
+        alt=""
+        aria-hidden="true"
+      >
+
+      <img
+        class="sticker-03"
+        src=""
+        alt=""
+        aria-hidden="true"
+      >
+
+      <img
+        class="sparkle sparkle-one"
+        src="assets/sparkle.svg"
+        alt=""
+        aria-hidden="true"
+      >
+
+      <img
+        class="sparkle sparkle-two"
+        src="assets/sparkle.svg"
+        alt=""
+        aria-hidden="true"
+      >
+
+      <span class="heart-doodle" aria-hidden="true">♡</span>
+
+    </section>
+
+    <!-- Binder rings -->
+    <div class="binder" aria-hidden="true">
+      <span></span>
+      <span></span>
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+
+    <!-- Corner decorations -->
+    <div class="corner-doodle doodle-top" aria-hidden="true">
+      ✧ 〰
+    </div>
+
+    <div class="corner-doodle doodle-bottom" aria-hidden="true">
+      ♡ ｡ﾟ
+    </div>
+
+  </main>
+
+  <!-- YAML parser -->
+  <script
+    src="https://cdn.jsdelivr.net/npm/js-yaml@4.1.0/dist/js-yaml.min.js"
+    defer
+  ></script>
+
+  <!-- Main script -->
+  <script src="script.js" defer></script>
+
+</body>
+</html>

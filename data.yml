@@ -1,0 +1,66 @@
+# My Journal content
+# Edit this file to change the text, calendar month, marked dates, and to-do list.
+# Keep the indentation as shown.
+
+tabs:
+  schedule:
+    entries:
+      - date: "7AM"
+        text: "We've agreed to wake up at 7:00 this weekend. But it's fine to let that little sleepyhead stay tangled in the blankets for another five minutes."
+      - date: "9AM"
+        text: "I've booked tickets to visit the Aerospace Exhibition at 9:00 on Nov. 20 in Linkon City. The free one-day tour guide has been all ready."
+      - date: "5PM"
+        text: "We've planned to watch the sunset together at 17:00 on Feb. 12. In space, I can see 16 sunsets in a day, but none of them compare to this one with her."
+    note:
+      title: "Note"
+      text: "Save a little space for the moments you want to remember."
+    todo:
+      title: "To do list"
+      items:
+        - text: "wake up"
+          checked: true
+        - text: "Aerospace Exhibition"
+          checked: false
+        - text: "sunset"
+          checked: false
+
+  calendar:
+    year: 2026
+    month: 12
+    markedDates:
+      - 3
+      - 10
+      - 15
+      - 24
+    intro: "a month full of little plans ♡"
+    comingUpTitle: "Coming up ✧"
+    comingUp:
+      - date: "Dec. 20"
+        text: "Aerospace Exhibition"
+      - date: "Dec. 27"
+        text: "A slow day together"
+
+  friends:
+    intro: "little moments worth keeping ♡"
+    entries:
+      - title: "ONE"
+        text: "A warm drink, a quiet afternoon, and a conversation that made time fly by."
+      - title: "TWO"
+        text: "Sunsets · sleepy mornings · stargazing · sharing dessert · taking the long way home"
+      - title: "THREE"
+        text: "Leave a space here for a favorite picture or a tiny keepsake."
+
+  notes:
+    intro: "Current Updates ✧"
+    diary: |-
+11.28 STANLOG、TRAVELOGを更新
+11.25 STANLOGを更新
+11.20~21 DIARYページのカテゴリと左メニュー修正、過去記事アップ
+11.19 記事ページ内ライトボックス導入～
+11.22 DIARYページの左メニューとアーカイブページ作成。
+11.17 記事を追加
+11.08 Giving this little corner a fresh new look. TumblrFEEDを設置（ラグいし動き安定しない）
+
+    entries:
+      - title: "Memo"
+        text: "Some little ideas"
